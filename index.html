@@ -1,1 +1,167 @@
-
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171327">
+<title>YOSRA | Bonne Année 2027</title>
+<style>
+:root{
+  --night:#171327; --plum:#302044; --gold:#f2d18b;
+  --cream:#fff8ed; --pink:#f6dce6; --muted:#d9c9dd;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif}
+body{
+  min-height:100svh;display:grid;place-items:center;padding:18px;
+  color:var(--cream);
+  background:radial-gradient(circle at 50% 15%,#59406b 0,#29203b 38%,#100d1b 100%);
+  overflow-x:hidden;
+}
+.card{
+  width:min(100%,430px);padding:14px;border:1px solid #e8c77b88;border-radius:28px;
+  background:linear-gradient(145deg,#2b203b,#171327 68%);
+  box-shadow:0 24px 70px #0008, inset 0 0 25px #fff1;
+  position:relative;overflow:hidden;text-align:center;
+}
+.card:before{content:"";position:absolute;inset:7px;border:1px solid #e8c77b55;border-radius:21px;pointer-events:none}
+.topline{font:600 10px/1.5 Arial,sans-serif;letter-spacing:4px;color:var(--gold);margin:10px 0 13px}
+h1{font-size:clamp(29px,8vw,42px);line-height:1.08;margin:5px 0 7px;color:#ffe8b6;text-shadow:0 2px 18px #f4c66b55}
+.year{font-size:clamp(48px,13vw,70px);font-weight:bold;letter-spacing:5px;color:#fff7e7;margin:0 0 13px;text-shadow:0 4px 22px #e9bd6c66}
+.video-wrap{position:relative;width:min(100%,300px);margin:0 auto;border-radius:19px;overflow:hidden;border:1px solid #f3d99a99;box-shadow:0 12px 35px #0008;background:#120e1c}
+video{display:block;width:100%;aspect-ratio:4/7;object-fit:cover}
+.shine{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 25%,#fff2 48%,transparent 68%);mix-blend-mode:screen}
+.message{font-size:clamp(16px,4.5vw,19px);line-height:1.55;color:#fff8ed;margin:17px 8px 6px}
+.sub{font:12px/1.65 Arial,sans-serif;color:var(--muted);margin:0 12px 16px}
+.signature{font:600 10px Arial,sans-serif;letter-spacing:4px;color:var(--gold);margin:13px 0 8px}
+.controls{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:12px 0 8px}
+button{border:1px solid #e8c77b99;border-radius:999px;padding:11px 17px;background:#f2d18b;color:#21172c;font-weight:700;font-size:12px;cursor:pointer}
+button.secondary{background:transparent;color:#ffe8b6}
+button:active{transform:scale(.97)}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.flake{position:absolute;top:-20px;color:#fff8;animation:fall linear infinite;text-shadow:0 0 8px #fff}
+@keyframes fall{to{transform:translate3d(25px,110vh,0) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.flake{display:none}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<main class="card">
+  <div class="topline">YOSRA STUDIO · VŒUX DE NOUVEL AN</div>
+  <h1>Bonne Année</h1>
+  <div class="year">2027</div>
+  <div class="video-wrap">
+    <video id="clip" playsinline controls preload="metadata">
+      <source src="1000216655.mp4" type="video/mp4">
+      Votre navigateur ne prend pas en charge la vidéo.
+    </video>
+    <div class="shine"></div>
+  </div>
+  <p class="message">Que cette nouvelle année soit remplie de bonheur, d'amour, de réussite et de merveilleux moments&nbsp;!</p>
+  <p class="sub">Que 2027 vous apporte mille raisons de sourire et de croire en vos rêves.</p>
+  <div class="controls">
+    <button id="play">▶ Lire la vidéo</button>
+    <button class="secondary" id="replay">↻ Recommencer</button>
+  </div>
+  <div class="signature">AVEC TENDRESSE · YOSRA</div>
+</main>
+<script>
+const video=document.getElementById('clip');
+document.getElementById('play').addEventListener('click',async()=>{
+  if(video.paused){try{await video.play()}catch(e){video.controls=true}}
+  else video.pause();
+});
+document.getElementById('replay').addEventListener('click',async()=>{
+  video.currentTime=0;try{await video.play()}catch(e){video.controls=true}
+});
+const snow=document.getElementById('snow');
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171327">
+<title>YOSRA | Bonne Année 2027</title>
+<style>
+:root{
+  --night:#171327; --plum:#302044; --gold:#f2d18b;
+  --cream:#fff8ed; --pink:#f6dce6; --muted:#d9c9dd;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif}
+body{
+  min-height:100svh;display:grid;place-items:center;padding:18px;
+  color:var(--cream);
+  background:radial-gradient(circle at 50% 15%,#59406b 0,#29203b 38%,#100d1b 100%);
+  overflow-x:hidden;
+}
+.card{
+  width:min(100%,430px);padding:14px;border:1px solid #e8c77b88;border-radius:28px;
+  background:linear-gradient(145deg,#2b203b,#171327 68%);
+  box-shadow:0 24px 70px #0008, inset 0 0 25px #fff1;
+  position:relative;overflow:hidden;text-align:center;
+}
+.card:before{content:"";position:absolute;inset:7px;border:1px solid #e8c77b55;border-radius:21px;pointer-events:none}
+.topline{font:600 10px/1.5 Arial,sans-serif;letter-spacing:4px;color:var(--gold);margin:10px 0 13px}
+h1{font-size:clamp(29px,8vw,42px);line-height:1.08;margin:5px 0 7px;color:#ffe8b6;text-shadow:0 2px 18px #f4c66b55}
+.year{font-size:clamp(48px,13vw,70px);font-weight:bold;letter-spacing:5px;color:#fff7e7;margin:0 0 13px;text-shadow:0 4px 22px #e9bd6c66}
+.video-wrap{position:relative;width:min(100%,300px);margin:0 auto;border-radius:19px;overflow:hidden;border:1px solid #f3d99a99;box-shadow:0 12px 35px #0008;background:#120e1c}
+video{display:block;width:100%;aspect-ratio:4/7;object-fit:cover}
+.shine{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 25%,#fff2 48%,transparent 68%);mix-blend-mode:screen}
+.message{font-size:clamp(16px,4.5vw,19px);line-height:1.55;color:#fff8ed;margin:17px 8px 6px}
+.sub{font:12px/1.65 Arial,sans-serif;color:var(--muted);margin:0 12px 16px}
+.signature{font:600 10px Arial,sans-serif;letter-spacing:4px;color:var(--gold);margin:13px 0 8px}
+.controls{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:12px 0 8px}
+button{border:1px solid #e8c77b99;border-radius:999px;padding:11px 17px;background:#f2d18b;color:#21172c;font-weight:700;font-size:12px;cursor:pointer}
+button.secondary{background:transparent;color:#ffe8b6}
+button:active{transform:scale(.97)}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.flake{position:absolute;top:-20px;color:#fff8;animation:fall linear infinite;text-shadow:0 0 8px #fff}
+@keyframes fall{to{transform:translate3d(25px,110vh,0) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.flake{display:none}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<main class="card">
+  <div class="topline">YOSRA STUDIO · VŒUX DE NOUVEL AN</div>
+  <h1>Bonne Année</h1>
+  <div class="year">2027</div>
+  <div class="video-wrap">
+    <video id="clip" playsinline controls preload="metadata">
+      <source src="1000216655.mp4" type="video/mp4">
+      Votre navigateur ne prend pas en charge la vidéo.
+    </video>
+    <div class="shine"></div>
+  </div>
+  <p class="message">Que cette nouvelle année soit remplie de bonheur, d'amour, de réussite et de merveilleux moments&nbsp;!</p>
+  <p class="sub">Que 2027 vous apporte mille raisons de sourire et de croire en vos rêves.</p>
+  <div class="controls">
+    <button id="play">▶ Lire la vidéo</button>
+    <button class="secondary" id="replay">↻ Recommencer</button>
+  </div>
+  <div class="signature">AVEC TENDRESSE · YOSRA</div>
+</main>
+<script>
+const video=document.getElementById('clip');
+document.getElementById('play').addEventListener('click',async()=>{
+  if(video.paused){try{await video.play()}catch(e){video.controls=true}}
+  else video.pause();
+});
+document.getElementById('replay').addEventListener('click',async()=>{
+  video.currentTime=0;try{await video.play()}catch(e){video.controls=true}
+});
+const snow=document.getElementById('snow');
+for(let i=0;i<28;i++){
+  const f=document.createElement('span');f.className='flake';
+  f.textContent=['✦','❄','•'][i%3];
+  f.style.left=(Math.random()*100)+'%';
+  f.style.animationDuration=(7+Math.random()*10)+'s';
+  f.style.animationDelay=(-Math.random()*15)+'s';
+  f.style.fontSize=(8+Math.random()*12)+'px';
+  f.style.opacity=(.25+Math.random()*.55);
+  snow.appendChild(f);
+}
+</script>
+</body>
+</html>
